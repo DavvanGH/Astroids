@@ -5,11 +5,12 @@ public class ShipManager : MonoBehaviour
 {
     [SerializeField] float MoveSpeed = 5f;
     [SerializeField] float RotationSpeed = 100f;
-
+    [SerializeField] GameObject ExhaustEffect;
     Rigidbody2D PlayerRb;
 
     private void Start()
     {
+        ExhaustEffect.SetActive(false);
         PlayerRb = GetComponent<Rigidbody2D>();
         PlayerRb.linearDamping = 3f;
     }
@@ -28,6 +29,11 @@ public class ShipManager : MonoBehaviour
         if (Keyboard.current.wKey.isPressed)
         {
             PlayerRb.AddForce(transform.up * MoveSpeed);
+            ExhaustEffect.SetActive(true);
+        }
+        else
+        {
+            ExhaustEffect.SetActive(false);
         }
     }
 }

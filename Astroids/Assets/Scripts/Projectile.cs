@@ -6,6 +6,11 @@ public class Projectile : MonoBehaviour
     public GameObject Bullet;
     public bool IsBullet;
     public float Speed = 10f;
+    void Start()
+    {
+        if (IsBullet)
+            Destroy(gameObject, 1f);
+    }
     void Update()
     {
         if (IsBullet)
