@@ -397,7 +397,7 @@ MonoBehaviour:
   - {fileID: 822317385}
   - {fileID: 1595844701}
   - {fileID: 1296319071}
-  spawnDelay: 2
+  spawnDelay: 1
 --- !u!4 &518872873
 Transform:
   m_ObjectHideFlags: 0
