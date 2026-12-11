@@ -364,6 +364,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShipManager
   MoveSpeed: 10
   RotationSpeed: 200
+  ExhaustEffect: {fileID: 760790435}
 --- !u!114 &733802823
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -391,6 +392,11 @@ MonoBehaviour:
   Bullet: {fileID: 1697602786801166725, guid: 656fae078f3f7b94c8c6b66f8ea3c85d, type: 3}
   IsBullet: 0
   Speed: 10
+--- !u!4 &733802826 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5707384085573634442, guid: 32bc94f0be8f8734e94357bb409e33f1, type: 3}
+  m_PrefabInstance: {fileID: 3752777178550490334}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &760790435
 GameObject:
   m_ObjectHideFlags: 0
@@ -476,12 +482,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 760790435}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.9835443, y: -1.7788663, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.36997885, z: 0}
+  m_LocalScale: {x: 0.6666667, y: 0.6666667, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 733802826}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &3752777178550490334
 PrefabInstance:
@@ -557,7 +563,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 5707384085573634442, guid: 32bc94f0be8f8734e94357bb409e33f1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 760790437}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5826481137033664941, guid: 32bc94f0be8f8734e94357bb409e33f1, type: 3}
       insertIndex: -1
@@ -581,4 +590,3 @@ SceneRoots:
   m_Roots:
   - {fileID: 455031156}
   - {fileID: 3752777178550490334}
-  - {fileID: 760790437}
