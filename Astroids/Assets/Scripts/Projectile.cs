@@ -21,7 +21,7 @@ public class Projectile : MonoBehaviour
     }
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (IsBullet && other.CompareTag("Enemy"))
+        if (IsBullet && other.CompareTag("Enemy") || other.CompareTag("Asteroid"))
         {
             Destroy(other.gameObject);
             Destroy(gameObject);
