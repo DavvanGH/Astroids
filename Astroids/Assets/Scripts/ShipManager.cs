@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class ShipManager : MonoBehaviour
 {
@@ -35,5 +36,10 @@ public class ShipManager : MonoBehaviour
         {
             ExhaustEffect.SetActive(false);
         }
+    }
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        Destroy(gameObject);
+        SceneManager.LoadScene("Vilgot");
     }
 }

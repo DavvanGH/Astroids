@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8490120481882813450}
   - component: {fileID: 5559113457409226813}
   - component: {fileID: 8322697677874987034}
-  m_Layer: 3
+  m_Layer: 6
   m_Name: meteor_Large
   m_TagString: Asteroid
   m_Icon: {fileID: 0}
@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 18.16, y: 0.43, z: 0}
-  m_LocalScale: {x: 2.2915576, y: 2.2915576, z: 2.2915576}
+  m_LocalScale: {x: 3.8788388, y: 3.8788388, z: 3.8788388}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -107,7 +107,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 1
-  m_Mass: 1
+  m_Mass: 2.9541557
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0

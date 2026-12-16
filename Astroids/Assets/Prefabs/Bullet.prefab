@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: -5609385680301140119}
   - component: {fileID: -3110476932170857847}
   - component: {fileID: -1092413516175336580}
-  m_Layer: 6
+  m_Layer: 8
   m_Name: Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
