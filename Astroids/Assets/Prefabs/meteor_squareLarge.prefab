@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 4202867646998522381}
   - component: {fileID: 5358251833834936563}
   - component: {fileID: -9211985374058085974}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: meteor_squareLarge
   m_TagString: Asteroid
   m_Icon: {fileID: 0}
