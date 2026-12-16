@@ -378,10 +378,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AsteroidSpawner
   Asteroids:
-  - {fileID: 1695161196858797290, guid: b54a2adc128ebd8408755bf2b2e5691a, type: 3}
-  - {fileID: 1632657471230737708, guid: 369690a6ce7591945b18de1bc6b88973, type: 3}
-  - {fileID: 3855747560346729490, guid: cdf61649f0654e04db8e5d40d2c4df76, type: 3}
-  - {fileID: 722654431128970579, guid: a9a2d7be83e6e4a4e847aa677ae195e0, type: 3}
+  - {fileID: 1695161196858797290, guid: 332ebe59cb9941f4bbdef74aaf3cb93e, type: 3}
+  - {fileID: 1632657471230737708, guid: 2691e7322065f434cb8fcb1a705067f7, type: 3}
+  - {fileID: 3855747560346729490, guid: ace8ed5b1b9879344bee7ecf40e54c85, type: 3}
+  - {fileID: 722654431128970579, guid: 25f1433b5bebc914f9fcc0b26f9978f3, type: 3}
   AsteroidsSpawnPos:
   - {fileID: 973635804}
   - {fileID: 1650848164}
