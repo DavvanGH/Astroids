@@ -31,6 +31,7 @@ public class ShipManager : MonoBehaviour
         {
             PlayerRb.AddForce(transform.up * MoveSpeed);
             ExhaustEffect.SetActive(true);
+            //vänta en tiondel sekund sen sätt exhaust till false
         }
         else
         {
